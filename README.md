@@ -54,7 +54,7 @@ A band above the prompt with rate-limit windows and session cost. A toast warns 
 /plugin install usage-band --marketplace Peippo1/claude-code-mods
 ```
 
-`context-band` and `usage-band` draw in the same place, so with both installed only one shows at a time.
+`context-band` and `usage-band` both draw above the prompt. With both installed, they show one above the other.
 
 ### Other ways to install
 
