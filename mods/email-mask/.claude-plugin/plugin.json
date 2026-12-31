@@ -1,0 +1,1 @@
+{ "name": "email-mask", "version": "0.2.0", "description": "Recording mode: masks emails, home paths and API-key-shaped strings in assistant messages; hover reveals one. /rec toggles.", "types": "./types/index.d.ts" }

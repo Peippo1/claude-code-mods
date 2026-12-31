@@ -1,0 +1,1 @@
+{ "name": "agents-pane", "version": "0.1.0", "description": "A side pane listing the session's running agents; opens when agents run, closes when the last stops.", "types": "./types/index.d.ts" }

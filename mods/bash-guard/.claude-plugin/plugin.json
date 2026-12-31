@@ -1,0 +1,1 @@
+{ "name": "bash-guard", "version": "0.1.0", "description": "Asks before risky Bash commands (rm -rf, force-push, push to main) and denies them unless you allow." }

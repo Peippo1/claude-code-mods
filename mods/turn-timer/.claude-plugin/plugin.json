@@ -1,0 +1,13 @@
+{
+  "name": "turn-timer",
+  "version": "0.1.0",
+  "description": "Shows the running turn's elapsed time in the status line and toasts when a turn runs long.",
+  "userConfig": {
+    "toastAfterSeconds": {
+      "type": "number",
+      "title": "Toast after (seconds)",
+      "description": "Toast the duration of any turn that takes longer than this. 0 turns the toast off.",
+      "default": 120
+    }
+  }
+}

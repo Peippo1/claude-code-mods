@@ -1,0 +1,36 @@
+{
+  "name": "claude-code-mods",
+  "owner": { "name": "Peippo1" },
+  "plugins": [
+    {
+      "name": "agents-pane",
+      "source": "./mods/agents-pane",
+      "description": "A side pane listing the session's running agents; opens when agents run, closes when the last stops."
+    },
+    {
+      "name": "bash-guard",
+      "source": "./mods/bash-guard",
+      "description": "Asks before risky Bash commands (rm -rf, force-push, push to main) and denies them unless you allow."
+    },
+    {
+      "name": "context-band",
+      "source": "./mods/context-band",
+      "description": "A live /context breakdown above the prompt: totals, stacked bar and legend; toasts when the window nears full."
+    },
+    {
+      "name": "email-mask",
+      "source": "./mods/email-mask",
+      "description": "Recording mode: masks emails, home paths and API-key-shaped strings in assistant messages; hover reveals one. /rec toggles."
+    },
+    {
+      "name": "turn-timer",
+      "source": "./mods/turn-timer",
+      "description": "Shows the running turn's elapsed time in the status line and toasts when a turn runs long."
+    },
+    {
+      "name": "usage-band",
+      "source": "./mods/usage-band",
+      "description": "A band above the prompt with rate-limit windows and session cost; toasts past 90%."
+    }
+  ]
+}

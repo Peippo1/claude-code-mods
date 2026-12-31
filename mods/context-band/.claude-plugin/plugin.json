@@ -1,0 +1,14 @@
+{
+  "name": "context-band",
+  "version": "0.2.0",
+  "description": "A live /context breakdown above the prompt: totals, stacked bar and legend; toasts when the window nears full.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "warnAtPercent": {
+      "type": "number",
+      "title": "Warn at (% of window)",
+      "description": "Toast once when the context passes this share of the window.",
+      "default": 80
+    }
+  }
+}
